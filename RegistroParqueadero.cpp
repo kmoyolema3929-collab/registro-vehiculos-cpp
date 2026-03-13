@@ -4,7 +4,7 @@
 
 using namespace std;
 
-// Estructura para guardar los datos del vehículo
+// Estructura para guardar los datos del vehiculo.
 struct Vehiculo {
     string placa;
     string marca;
